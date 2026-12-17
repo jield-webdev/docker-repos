@@ -22,10 +22,11 @@ single container app in Azure.
 
 PHP versions:
 
-- 8.2.36
-- 8.3.37
-- 8.4.28
-- 8.5.13
+- 8.2.37
+- 8.3.38
+- 8.4.29
+- 8.5.14
+- 8.6.1
 
 ## PHP 8.6 development images
 
